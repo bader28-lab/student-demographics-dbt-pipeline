@@ -60,7 +60,8 @@ final as (
         s.sexe,
         s.age_band_insee,
         s.nb_students,
-        i.population as population_insee
+        i.population as population_insee,
+        i.population is not null as has_insee_match
 
     from students_agg s
     left join insee_pop i

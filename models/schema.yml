@@ -43,7 +43,11 @@ models:
           - not_null
 
   - name: mart_comparaison_insee
-    description: Table comparant le profil des etudiants OC (annee, region, sexe, tranche d'age) a la population francaise correspondante, source INSEE. Les tranches d'age des etudiants sont recodees pour correspondre aux 5 grandes classes d'age INSEE.
+    description: >
+      Table comparant le profil des etudiants OC (annee, region, sexe, tranche d'age) a la population francaise correspondante, source INSEE.
+      Les tranches d'age des etudiants sont recodees pour correspondre aux grandes classes d'age INSEE.
+      L'INSEE ne publie que M et F : les lignes 'Non declare' sont conservees (les totaux restent justes) mais n'ont pas de population.
+      Pour tout taux de representation, filtrer sur has_insee_match = true.
     columns:
       - name: year_path_started
         description: Annee de debut du parcours
@@ -51,5 +55,15 @@ models:
           - not_null
       - name: nb_students
         description: Nombre d'inscriptions OC pour la combinaison annee/region/sexe/tranche d'age
+        data_tests:
+          - not_null
+      - name: population_insee
+        description: Population INSEE de la combinaison annee/region/sexe/tranche d'age, NULL si sexe = 'Non declare'
+        data_tests:
+          - not_null:
+              config:
+                where: "sexe in ('M', 'F')"
+      - name: has_insee_match
+        description: Vrai si la ligne a une population INSEE correspondante, donc utilisable pour un taux de representation
         data_tests:
           - not_null
