@@ -48,7 +48,7 @@ insee_pop as (
         age_band_insee,
         population
 
-    from {{ source('insee', 'population_region') }}
+    from {{ ref('stg_insee_population') }}
 
 ),
 

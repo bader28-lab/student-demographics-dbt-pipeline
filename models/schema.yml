@@ -1,6 +1,14 @@
 version: 2
 
 models:
+  - name: stg_insee_population
+    description: Table de staging de la population INSEE. Grain = une ligne par annee, region, sexe et grande classe d'age.
+    columns:
+      - name: population
+        description: Estimation de population au 1er janvier
+        data_tests:
+          - not_null
+
   - name: stg_students
     description: Table de staging des inscriptions etudiantes au parcours Data. Grain = une ligne par etudiant et par annee d'inscription (un meme etudiant peut se reinscrire plusieurs annees, 568 cas identifies). Valeurs GENDER manquantes recodees en 'Non declare', colonne PATH_CATEGORY_NAME supprimee (valeur constante). Aucun doublon technique dans la source (verifie par audit).
     columns:
