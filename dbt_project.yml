@@ -4,7 +4,7 @@ version: '1.0.0'
 config-version: 2
 
 # Profil de connexion utilise par ce projet
-profile: 'default'
+profile: 'student_demographics'
 
 # Emplacements des differents types de fichiers du projet
 model-paths: ["models"]

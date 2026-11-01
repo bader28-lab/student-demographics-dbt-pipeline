@@ -1,0 +1,561 @@
+year,region,sexe,age_band_insee,population
+2022,Auvergne-Rhône-Alpes,M,0 a 19 ans,998193
+2022,Auvergne-Rhône-Alpes,F,0 a 19 ans,946507
+2022,Auvergne-Rhône-Alpes,M,20 a 39 ans,971312
+2022,Auvergne-Rhône-Alpes,F,20 a 39 ans,974677
+2022,Auvergne-Rhône-Alpes,M,40 a 59 ans,1045203
+2022,Auvergne-Rhône-Alpes,F,40 a 59 ans,1062770
+2022,Auvergne-Rhône-Alpes,M,60 a 74 ans,646009
+2022,Auvergne-Rhône-Alpes,F,60 a 74 ans,722068
+2022,Auvergne-Rhône-Alpes,M,75 ans et plus,317901
+2022,Auvergne-Rhône-Alpes,F,75 ans et plus,479244
+2022,Bourgogne-Franche-Comté,M,0 a 19 ans,322559
+2022,Bourgogne-Franche-Comté,F,0 a 19 ans,302970
+2022,Bourgogne-Franche-Comté,M,20 a 39 ans,305863
+2022,Bourgogne-Franche-Comté,F,20 a 39 ans,296456
+2022,Bourgogne-Franche-Comté,M,40 a 59 ans,355247
+2022,Bourgogne-Franche-Comté,F,40 a 59 ans,361085
+2022,Bourgogne-Franche-Comté,M,60 a 74 ans,259671
+2022,Bourgogne-Franche-Comté,F,60 a 74 ans,286411
+2022,Bourgogne-Franche-Comté,M,75 ans et plus,125242
+2022,Bourgogne-Franche-Comté,F,75 ans et plus,188473
+2022,Bretagne,M,0 a 19 ans,398327
+2022,Bretagne,F,0 a 19 ans,377060
+2022,Bretagne,M,20 a 39 ans,375995
+2022,Bretagne,F,20 a 39 ans,364834
+2022,Bretagne,M,40 a 59 ans,438501
+2022,Bretagne,F,40 a 59 ans,442454
+2022,Bretagne,M,60 a 74 ans,311265
+2022,Bretagne,F,60 a 74 ans,346642
+2022,Bretagne,M,75 ans et plus,141840
+2022,Bretagne,F,75 ans et plus,225927
+2022,Centre-Val de Loire,M,0 a 19 ans,307106
+2022,Centre-Val de Loire,F,0 a 19 ans,289904
+2022,Centre-Val de Loire,M,20 a 39 ans,275773
+2022,Centre-Val de Loire,F,20 a 39 ans,276402
+2022,Centre-Val de Loire,M,40 a 59 ans,325827
+2022,Centre-Val de Loire,F,40 a 59 ans,335713
+2022,Centre-Val de Loire,M,60 a 74 ans,230471
+2022,Centre-Val de Loire,F,60 a 74 ans,256230
+2022,Centre-Val de Loire,M,75 ans et plus,113974
+2022,Centre-Val de Loire,F,75 ans et plus,170197
+2022,Corse,M,0 a 19 ans,36119
+2022,Corse,F,0 a 19 ans,34423
+2022,Corse,M,20 a 39 ans,37287
+2022,Corse,F,20 a 39 ans,39089
+2022,Corse,M,40 a 59 ans,46571
+2022,Corse,F,40 a 59 ans,48377
+2022,Corse,M,60 a 74 ans,32967
+2022,Corse,F,60 a 74 ans,35322
+2022,Corse,M,75 ans et plus,17382
+2022,Corse,F,75 ans et plus,23739
+2022,Grand Est,M,0 a 19 ans,645181
+2022,Grand Est,F,0 a 19 ans,610964
+2022,Grand Est,M,20 a 39 ans,659137
+2022,Grand Est,F,20 a 39 ans,648274
+2022,Grand Est,M,40 a 59 ans,718032
+2022,Grand Est,F,40 a 59 ans,730533
+2022,Grand Est,M,60 a 74 ans,483114
+2022,Grand Est,F,60 a 74 ans,534964
+2022,Grand Est,M,75 ans et plus,208330
+2022,Grand Est,F,75 ans et plus,321550
+2022,Hauts-de-France,M,0 a 19 ans,773552
+2022,Hauts-de-France,F,0 a 19 ans,736664
+2022,Hauts-de-France,M,20 a 39 ans,721487
+2022,Hauts-de-France,F,20 a 39 ans,727373
+2022,Hauts-de-France,M,40 a 59 ans,756346
+2022,Hauts-de-France,F,40 a 59 ans,772050
+2022,Hauts-de-France,M,60 a 74 ans,473283
+2022,Hauts-de-France,F,60 a 74 ans,542556
+2022,Hauts-de-France,M,75 ans et plus,184872
+2022,Hauts-de-France,F,75 ans et plus,310733
+2022,Île-de-France,M,0 a 19 ans,1582466
+2022,Île-de-France,F,0 a 19 ans,1517171
+2022,Île-de-France,M,20 a 39 ans,1681210
+2022,Île-de-France,F,20 a 39 ans,1777125
+2022,Île-de-France,M,40 a 59 ans,1582831
+2022,Île-de-France,F,40 a 59 ans,1645676
+2022,Île-de-France,M,60 a 74 ans,788348
+2022,Île-de-France,F,60 a 74 ans,913961
+2022,Île-de-France,M,75 ans et plus,353835
+2022,Île-de-France,F,75 ans et plus,538341
+2022,Normandie,M,0 a 19 ans,399697
+2022,Normandie,F,0 a 19 ans,378466
+2022,Normandie,M,20 a 39 ans,372551
+2022,Normandie,F,20 a 39 ans,371434
+2022,Normandie,M,40 a 59 ans,414692
+2022,Normandie,F,40 a 59 ans,427338
+2022,Normandie,M,60 a 74 ans,296677
+2022,Normandie,F,60 a 74 ans,334182
+2022,Normandie,M,75 ans et plus,132721
+2022,Normandie,F,75 ans et plus,211316
+2022,Nouvelle-Aquitaine,M,0 a 19 ans,662772
+2022,Nouvelle-Aquitaine,F,0 a 19 ans,627833
+2022,Nouvelle-Aquitaine,M,20 a 39 ans,653160
+2022,Nouvelle-Aquitaine,F,20 a 39 ans,654581
+2022,Nouvelle-Aquitaine,M,40 a 59 ans,777279
+2022,Nouvelle-Aquitaine,F,40 a 59 ans,810227
+2022,Nouvelle-Aquitaine,M,60 a 74 ans,571221
+2022,Nouvelle-Aquitaine,F,60 a 74 ans,642073
+2022,Nouvelle-Aquitaine,M,75 ans et plus,284593
+2022,Nouvelle-Aquitaine,F,75 ans et plus,429645
+2022,Occitanie,M,0 a 19 ans,686993
+2022,Occitanie,F,0 a 19 ans,652452
+2022,Occitanie,M,20 a 39 ans,679984
+2022,Occitanie,F,20 a 39 ans,685964
+2022,Occitanie,M,40 a 59 ans,762413
+2022,Occitanie,F,40 a 59 ans,798045
+2022,Occitanie,M,60 a 74 ans,538363
+2022,Occitanie,F,60 a 74 ans,600918
+2022,Occitanie,M,75 ans et plus,273855
+2022,Occitanie,F,75 ans et plus,401744
+2022,Pays de la Loire,M,0 a 19 ans,480954
+2022,Pays de la Loire,F,0 a 19 ans,454243
+2022,Pays de la Loire,M,20 a 39 ans,442256
+2022,Pays de la Loire,F,20 a 39 ans,436630
+2022,Pays de la Loire,M,40 a 59 ans,493147
+2022,Pays de la Loire,F,40 a 59 ans,497010
+2022,Pays de la Loire,M,60 a 74 ans,325132
+2022,Pays de la Loire,F,60 a 74 ans,362927
+2022,Pays de la Loire,M,75 ans et plus,152799
+2022,Pays de la Loire,F,75 ans et plus,234118
+2022,Provence-Alpes-Côte d'Azur,M,0 a 19 ans,578427
+2022,Provence-Alpes-Côte d'Azur,F,0 a 19 ans,546316
+2022,Provence-Alpes-Côte d'Azur,M,20 a 39 ans,563815
+2022,Provence-Alpes-Côte d'Azur,F,20 a 39 ans,581427
+2022,Provence-Alpes-Côte d'Azur,M,40 a 59 ans,645998
+2022,Provence-Alpes-Côte d'Azur,F,40 a 59 ans,690128
+2022,Provence-Alpes-Côte d'Azur,M,60 a 74 ans,441810
+2022,Provence-Alpes-Côte d'Azur,F,60 a 74 ans,511730
+2022,Provence-Alpes-Côte d'Azur,M,75 ans et plus,244708
+2022,Provence-Alpes-Côte d'Azur,F,75 ans et plus,365953
+2022,DROM,M,0 a 19 ans,353652
+2022,DROM,F,0 a 19 ans,348583
+2022,DROM,M,20 a 39 ans,228129
+2022,DROM,F,20 a 39 ans,277437
+2022,DROM,M,40 a 59 ans,259936
+2022,DROM,F,40 a 59 ans,301922
+2022,DROM,M,60 a 74 ans,147567
+2022,DROM,F,60 a 74 ans,165137
+2022,DROM,M,75 ans et plus,53757
+2022,DROM,F,75 ans et plus,77832
+2023,Auvergne-Rhône-Alpes,M,0 a 19 ans,995507
+2023,Auvergne-Rhône-Alpes,F,0 a 19 ans,942869
+2023,Auvergne-Rhône-Alpes,M,20 a 39 ans,974915
+2023,Auvergne-Rhône-Alpes,F,20 a 39 ans,976150
+2023,Auvergne-Rhône-Alpes,M,40 a 59 ans,1048120
+2023,Auvergne-Rhône-Alpes,F,40 a 59 ans,1066450
+2023,Auvergne-Rhône-Alpes,M,60 a 74 ans,646767
+2023,Auvergne-Rhône-Alpes,F,60 a 74 ans,721657
+2023,Auvergne-Rhône-Alpes,M,75 ans et plus,331561
+2023,Auvergne-Rhône-Alpes,F,75 ans et plus,492440
+2023,Bourgogne-Franche-Comté,M,0 a 19 ans,319483
+2023,Bourgogne-Franche-Comté,F,0 a 19 ans,300566
+2023,Bourgogne-Franche-Comté,M,20 a 39 ans,305762
+2023,Bourgogne-Franche-Comté,F,20 a 39 ans,294822
+2023,Bourgogne-Franche-Comté,M,40 a 59 ans,354293
+2023,Bourgogne-Franche-Comté,F,40 a 59 ans,359544
+2023,Bourgogne-Franche-Comté,M,60 a 74 ans,257797
+2023,Bourgogne-Franche-Comté,F,60 a 74 ans,284604
+2023,Bourgogne-Franche-Comté,M,75 ans et plus,130315
+2023,Bourgogne-Franche-Comté,F,75 ans et plus,193048
+2023,Bretagne,M,0 a 19 ans,396953
+2023,Bretagne,F,0 a 19 ans,375038
+2023,Bretagne,M,20 a 39 ans,377560
+2023,Bretagne,F,20 a 39 ans,366316
+2023,Bretagne,M,40 a 59 ans,439182
+2023,Bretagne,F,40 a 59 ans,443587
+2023,Bretagne,M,60 a 74 ans,312646
+2023,Bretagne,F,60 a 74 ans,347735
+2023,Bretagne,M,75 ans et plus,149043
+2023,Bretagne,F,75 ans et plus,232188
+2023,Centre-Val de Loire,M,0 a 19 ans,305816
+2023,Centre-Val de Loire,F,0 a 19 ans,287469
+2023,Centre-Val de Loire,M,20 a 39 ans,276019
+2023,Centre-Val de Loire,F,20 a 39 ans,276220
+2023,Centre-Val de Loire,M,40 a 59 ans,324692
+2023,Centre-Val de Loire,F,40 a 59 ans,334633
+2023,Centre-Val de Loire,M,60 a 74 ans,229245
+2023,Centre-Val de Loire,F,60 a 74 ans,255290
+2023,Centre-Val de Loire,M,75 ans et plus,118231
+2023,Centre-Val de Loire,F,75 ans et plus,174101
+2023,Corse,M,0 a 19 ans,36313
+2023,Corse,F,0 a 19 ans,34650
+2023,Corse,M,20 a 39 ans,37410
+2023,Corse,F,20 a 39 ans,39188
+2023,Corse,M,40 a 59 ans,46853
+2023,Corse,F,40 a 59 ans,48777
+2023,Corse,M,60 a 74 ans,33207
+2023,Corse,F,60 a 74 ans,35648
+2023,Corse,M,75 ans et plus,17892
+2023,Corse,F,75 ans et plus,24328
+2023,Grand Est,M,0 a 19 ans,639712
+2023,Grand Est,F,0 a 19 ans,604857
+2023,Grand Est,M,20 a 39 ans,657390
+2023,Grand Est,F,20 a 39 ans,645214
+2023,Grand Est,M,40 a 59 ans,714687
+2023,Grand Est,F,40 a 59 ans,727975
+2023,Grand Est,M,60 a 74 ans,483640
+2023,Grand Est,F,60 a 74 ans,536074
+2023,Grand Est,M,75 ans et plus,216763
+2023,Grand Est,F,75 ans et plus,328160
+2023,Hauts-de-France,M,0 a 19 ans,765005
+2023,Hauts-de-France,F,0 a 19 ans,728461
+2023,Hauts-de-France,M,20 a 39 ans,718587
+2023,Hauts-de-France,F,20 a 39 ans,724056
+2023,Hauts-de-France,M,40 a 59 ans,755532
+2023,Hauts-de-France,F,40 a 59 ans,770916
+2023,Hauts-de-France,M,60 a 74 ans,472463
+2023,Hauts-de-France,F,60 a 74 ans,541209
+2023,Hauts-de-France,M,75 ans et plus,194489
+2023,Hauts-de-France,F,75 ans et plus,319574
+2023,Île-de-France,M,0 a 19 ans,1571011
+2023,Île-de-France,F,0 a 19 ans,1504892
+2023,Île-de-France,M,20 a 39 ans,1690961
+2023,Île-de-France,F,20 a 39 ans,1781148
+2023,Île-de-France,M,40 a 59 ans,1584111
+2023,Île-de-France,F,40 a 59 ans,1645298
+2023,Île-de-France,M,60 a 74 ans,789654
+2023,Île-de-France,F,60 a 74 ans,915410
+2023,Île-de-France,M,75 ans et plus,369628
+2023,Île-de-France,F,75 ans et plus,555246
+2023,Normandie,M,0 a 19 ans,396838
+2023,Normandie,F,0 a 19 ans,375695
+2023,Normandie,M,20 a 39 ans,373085
+2023,Normandie,F,20 a 39 ans,369903
+2023,Normandie,M,40 a 59 ans,413541
+2023,Normandie,F,40 a 59 ans,426036
+2023,Normandie,M,60 a 74 ans,295689
+2023,Normandie,F,60 a 74 ans,334167
+2023,Normandie,M,75 ans et plus,138432
+2023,Normandie,F,75 ans et plus,216136
+2023,Nouvelle-Aquitaine,M,0 a 19 ans,660654
+2023,Nouvelle-Aquitaine,F,0 a 19 ans,625869
+2023,Nouvelle-Aquitaine,M,20 a 39 ans,656768
+2023,Nouvelle-Aquitaine,F,20 a 39 ans,656235
+2023,Nouvelle-Aquitaine,M,40 a 59 ans,777960
+2023,Nouvelle-Aquitaine,F,40 a 59 ans,811449
+2023,Nouvelle-Aquitaine,M,60 a 74 ans,571138
+2023,Nouvelle-Aquitaine,F,60 a 74 ans,642144
+2023,Nouvelle-Aquitaine,M,75 ans et plus,296163
+2023,Nouvelle-Aquitaine,F,75 ans et plus,440434
+2023,Occitanie,M,0 a 19 ans,686861
+2023,Occitanie,F,0 a 19 ans,651736
+2023,Occitanie,M,20 a 39 ans,685777
+2023,Occitanie,F,20 a 39 ans,689751
+2023,Occitanie,M,40 a 59 ans,765173
+2023,Occitanie,F,40 a 59 ans,801282
+2023,Occitanie,M,60 a 74 ans,539856
+2023,Occitanie,F,60 a 74 ans,602191
+2023,Occitanie,M,75 ans et plus,284928
+2023,Occitanie,F,75 ans et plus,413698
+2023,Pays de la Loire,M,0 a 19 ans,478816
+2023,Pays de la Loire,F,0 a 19 ans,451319
+2023,Pays de la Loire,M,20 a 39 ans,445841
+2023,Pays de la Loire,F,20 a 39 ans,438264
+2023,Pays de la Loire,M,40 a 59 ans,495092
+2023,Pays de la Loire,F,40 a 59 ans,499227
+2023,Pays de la Loire,M,60 a 74 ans,325518
+2023,Pays de la Loire,F,60 a 74 ans,363323
+2023,Pays de la Loire,M,75 ans et plus,159913
+2023,Pays de la Loire,F,75 ans et plus,241111
+2023,Provence-Alpes-Côte d'Azur,M,0 a 19 ans,577152
+2023,Provence-Alpes-Côte d'Azur,F,0 a 19 ans,544009
+2023,Provence-Alpes-Côte d'Azur,M,20 a 39 ans,565341
+2023,Provence-Alpes-Côte d'Azur,F,20 a 39 ans,582834
+2023,Provence-Alpes-Côte d'Azur,M,40 a 59 ans,647807
+2023,Provence-Alpes-Côte d'Azur,F,40 a 59 ans,690905
+2023,Provence-Alpes-Côte d'Azur,M,60 a 74 ans,442709
+2023,Provence-Alpes-Côte d'Azur,F,60 a 74 ans,512908
+2023,Provence-Alpes-Côte d'Azur,M,75 ans et plus,254129
+2023,Provence-Alpes-Côte d'Azur,F,75 ans et plus,376555
+2023,DROM,M,0 a 19 ans,354176
+2023,DROM,F,0 a 19 ans,348220
+2023,DROM,M,20 a 39 ans,228066
+2023,DROM,F,20 a 39 ans,278929
+2023,DROM,M,40 a 59 ans,257966
+2023,DROM,F,40 a 59 ans,300937
+2023,DROM,M,60 a 74 ans,153046
+2023,DROM,F,60 a 74 ans,171125
+2023,DROM,M,75 ans et plus,56121
+2023,DROM,F,75 ans et plus,80111
+2024,Auvergne-Rhône-Alpes,M,0 a 19 ans,990439
+2024,Auvergne-Rhône-Alpes,F,0 a 19 ans,938085
+2024,Auvergne-Rhône-Alpes,M,20 a 39 ans,981668
+2024,Auvergne-Rhône-Alpes,F,20 a 39 ans,978485
+2024,Auvergne-Rhône-Alpes,M,40 a 59 ans,1046279
+2024,Auvergne-Rhône-Alpes,F,40 a 59 ans,1065868
+2024,Auvergne-Rhône-Alpes,M,60 a 74 ans,650465
+2024,Auvergne-Rhône-Alpes,F,60 a 74 ans,723971
+2024,Auvergne-Rhône-Alpes,M,75 ans et plus,346285
+2024,Auvergne-Rhône-Alpes,F,75 ans et plus,507257
+2024,Bourgogne-Franche-Comté,M,0 a 19 ans,316826
+2024,Bourgogne-Franche-Comté,F,0 a 19 ans,298011
+2024,Bourgogne-Franche-Comté,M,20 a 39 ans,306102
+2024,Bourgogne-Franche-Comté,F,20 a 39 ans,294194
+2024,Bourgogne-Franche-Comté,M,40 a 59 ans,351534
+2024,Bourgogne-Franche-Comté,F,40 a 59 ans,356369
+2024,Bourgogne-Franche-Comté,M,60 a 74 ans,256370
+2024,Bourgogne-Franche-Comté,F,60 a 74 ans,283580
+2024,Bourgogne-Franche-Comté,M,75 ans et plus,136213
+2024,Bourgogne-Franche-Comté,F,75 ans et plus,197961
+2024,Bretagne,M,0 a 19 ans,394833
+2024,Bretagne,F,0 a 19 ans,372748
+2024,Bretagne,M,20 a 39 ans,380615
+2024,Bretagne,F,20 a 39 ans,369172
+2024,Bretagne,M,40 a 59 ans,438369
+2024,Bretagne,F,40 a 59 ans,442808
+2024,Bretagne,M,60 a 74 ans,314269
+2024,Bretagne,F,60 a 74 ans,348883
+2024,Bretagne,M,75 ans et plus,156996
+2024,Bretagne,F,75 ans et plus,239895
+2024,Centre-Val de Loire,M,0 a 19 ans,304080
+2024,Centre-Val de Loire,F,0 a 19 ans,285303
+2024,Centre-Val de Loire,M,20 a 39 ans,276934
+2024,Centre-Val de Loire,F,20 a 39 ans,276285
+2024,Centre-Val de Loire,M,40 a 59 ans,322268
+2024,Centre-Val de Loire,F,40 a 59 ans,332474
+2024,Centre-Val de Loire,M,60 a 74 ans,228108
+2024,Centre-Val de Loire,F,60 a 74 ans,254585
+2024,Centre-Val de Loire,M,75 ans et plus,123182
+2024,Centre-Val de Loire,F,75 ans et plus,178796
+2024,Corse,M,0 a 19 ans,36301
+2024,Corse,F,0 a 19 ans,34845
+2024,Corse,M,20 a 39 ans,37618
+2024,Corse,F,20 a 39 ans,39386
+2024,Corse,M,40 a 59 ans,47053
+2024,Corse,F,40 a 59 ans,48895
+2024,Corse,M,60 a 74 ans,33411
+2024,Corse,F,60 a 74 ans,36073
+2024,Corse,M,75 ans et plus,18643
+2024,Corse,F,75 ans et plus,25012
+2024,Grand Est,M,0 a 19 ans,633451
+2024,Grand Est,F,0 a 19 ans,598912
+2024,Grand Est,M,20 a 39 ans,657614
+2024,Grand Est,F,20 a 39 ans,643249
+2024,Grand Est,M,40 a 59 ans,708528
+2024,Grand Est,F,40 a 59 ans,721768
+2024,Grand Est,M,60 a 74 ans,484597
+2024,Grand Est,F,60 a 74 ans,538078
+2024,Grand Est,M,75 ans et plus,226701
+2024,Grand Est,F,75 ans et plus,336826
+2024,Hauts-de-France,M,0 a 19 ans,756632
+2024,Hauts-de-France,F,0 a 19 ans,719938
+2024,Hauts-de-France,M,20 a 39 ans,717255
+2024,Hauts-de-France,F,20 a 39 ans,722381
+2024,Hauts-de-France,M,40 a 59 ans,751208
+2024,Hauts-de-France,F,40 a 59 ans,766000
+2024,Hauts-de-France,M,60 a 74 ans,472721
+2024,Hauts-de-France,F,60 a 74 ans,540516
+2024,Hauts-de-France,M,75 ans et plus,205367
+2024,Hauts-de-France,F,75 ans et plus,330520
+2024,Île-de-France,M,0 a 19 ans,1560702
+2024,Île-de-France,F,0 a 19 ans,1491215
+2024,Île-de-France,M,20 a 39 ans,1699468
+2024,Île-de-France,F,20 a 39 ans,1785049
+2024,Île-de-France,M,40 a 59 ans,1580210
+2024,Île-de-France,F,40 a 59 ans,1641079
+2024,Île-de-France,M,60 a 74 ans,793332
+2024,Île-de-France,F,60 a 74 ans,918910
+2024,Île-de-France,M,75 ans et plus,387155
+2024,Île-de-France,F,75 ans et plus,573231
+2024,Normandie,M,0 a 19 ans,393825
+2024,Normandie,F,0 a 19 ans,372414
+2024,Normandie,M,20 a 39 ans,374282
+2024,Normandie,F,20 a 39 ans,369366
+2024,Normandie,M,40 a 59 ans,410285
+2024,Normandie,F,40 a 59 ans,423114
+2024,Normandie,M,60 a 74 ans,295867
+2024,Normandie,F,60 a 74 ans,334035
+2024,Normandie,M,75 ans et plus,144908
+2024,Normandie,F,75 ans et plus,222947
+2024,Nouvelle-Aquitaine,M,0 a 19 ans,657916
+2024,Nouvelle-Aquitaine,F,0 a 19 ans,623526
+2024,Nouvelle-Aquitaine,M,20 a 39 ans,661564
+2024,Nouvelle-Aquitaine,F,20 a 39 ans,658774
+2024,Nouvelle-Aquitaine,M,40 a 59 ans,776376
+2024,Nouvelle-Aquitaine,F,40 a 59 ans,809780
+2024,Nouvelle-Aquitaine,M,60 a 74 ans,571703
+2024,Nouvelle-Aquitaine,F,60 a 74 ans,643207
+2024,Nouvelle-Aquitaine,M,75 ans et plus,309926
+2024,Nouvelle-Aquitaine,F,75 ans et plus,453830
+2024,Occitanie,M,0 a 19 ans,685916
+2024,Occitanie,F,0 a 19 ans,650266
+2024,Occitanie,M,20 a 39 ans,692398
+2024,Occitanie,F,20 a 39 ans,694589
+2024,Occitanie,M,40 a 59 ans,764485
+2024,Occitanie,F,40 a 59 ans,801134
+2024,Occitanie,M,60 a 74 ans,542701
+2024,Occitanie,F,60 a 74 ans,605571
+2024,Occitanie,M,75 ans et plus,298107
+2024,Occitanie,F,75 ans et plus,427135
+2024,Pays de la Loire,M,0 a 19 ans,475730
+2024,Pays de la Loire,F,0 a 19 ans,448193
+2024,Pays de la Loire,M,20 a 39 ans,450619
+2024,Pays de la Loire,F,20 a 39 ans,440905
+2024,Pays de la Loire,M,40 a 59 ans,495779
+2024,Pays de la Loire,F,40 a 59 ans,499436
+2024,Pays de la Loire,M,60 a 74 ans,325872
+2024,Pays de la Loire,F,60 a 74 ans,364110
+2024,Pays de la Loire,M,75 ans et plus,168283
+2024,Pays de la Loire,F,75 ans et plus,249329
+2024,Provence-Alpes-Côte d'Azur,M,0 a 19 ans,575056
+2024,Provence-Alpes-Côte d'Azur,F,0 a 19 ans,541339
+2024,Provence-Alpes-Côte d'Azur,M,20 a 39 ans,567955
+2024,Provence-Alpes-Côte d'Azur,F,20 a 39 ans,584421
+2024,Provence-Alpes-Côte d'Azur,M,40 a 59 ans,646487
+2024,Provence-Alpes-Côte d'Azur,F,40 a 59 ans,688768
+2024,Provence-Alpes-Côte d'Azur,M,60 a 74 ans,445272
+2024,Provence-Alpes-Côte d'Azur,F,60 a 74 ans,516131
+2024,Provence-Alpes-Côte d'Azur,M,75 ans et plus,264692
+2024,Provence-Alpes-Côte d'Azur,F,75 ans et plus,388220
+2024,DROM,M,0 a 19 ans,354769
+2024,DROM,F,0 a 19 ans,348683
+2024,DROM,M,20 a 39 ans,227099
+2024,DROM,F,20 a 39 ans,279213
+2024,DROM,M,40 a 59 ans,256132
+2024,DROM,F,40 a 59 ans,299181
+2024,DROM,M,60 a 74 ans,159283
+2024,DROM,F,60 a 74 ans,177698
+2024,DROM,M,75 ans et plus,58551
+2024,DROM,F,75 ans et plus,83048
+2025,Auvergne-Rhône-Alpes,M,0 a 19 ans,985003
+2025,Auvergne-Rhône-Alpes,F,0 a 19 ans,932535
+2025,Auvergne-Rhône-Alpes,M,20 a 39 ans,987677
+2025,Auvergne-Rhône-Alpes,F,20 a 39 ans,980849
+2025,Auvergne-Rhône-Alpes,M,40 a 59 ans,1044367
+2025,Auvergne-Rhône-Alpes,F,40 a 59 ans,1065283
+2025,Auvergne-Rhône-Alpes,M,60 a 74 ans,656098
+2025,Auvergne-Rhône-Alpes,F,60 a 74 ans,727096
+2025,Auvergne-Rhône-Alpes,M,75 ans et plus,359765
+2025,Auvergne-Rhône-Alpes,F,75 ans et plus,521423
+2025,Bourgogne-Franche-Comté,M,0 a 19 ans,313454
+2025,Bourgogne-Franche-Comté,F,0 a 19 ans,294004
+2025,Bourgogne-Franche-Comté,M,20 a 39 ans,306378
+2025,Bourgogne-Franche-Comté,F,20 a 39 ans,294176
+2025,Bourgogne-Franche-Comté,M,40 a 59 ans,349022
+2025,Bourgogne-Franche-Comté,F,40 a 59 ans,353435
+2025,Bourgogne-Franche-Comté,M,60 a 74 ans,255672
+2025,Bourgogne-Franche-Comté,F,60 a 74 ans,282256
+2025,Bourgogne-Franche-Comté,M,75 ans et plus,141410
+2025,Bourgogne-Franche-Comté,F,75 ans et plus,203273
+2025,Bretagne,M,0 a 19 ans,392314
+2025,Bretagne,F,0 a 19 ans,370396
+2025,Bretagne,M,20 a 39 ans,383817
+2025,Bretagne,F,20 a 39 ans,371131
+2025,Bretagne,M,40 a 59 ans,436960
+2025,Bretagne,F,40 a 59 ans,442514
+2025,Bretagne,M,60 a 74 ans,316502
+2025,Bretagne,F,60 a 74 ans,349992
+2025,Bretagne,M,75 ans et plus,164694
+2025,Bretagne,F,75 ans et plus,247575
+2025,Centre-Val de Loire,M,0 a 19 ans,301382
+2025,Centre-Val de Loire,F,0 a 19 ans,282685
+2025,Centre-Val de Loire,M,20 a 39 ans,278389
+2025,Centre-Val de Loire,F,20 a 39 ans,276038
+2025,Centre-Val de Loire,M,40 a 59 ans,319807
+2025,Centre-Val de Loire,F,40 a 59 ans,330569
+2025,Centre-Val de Loire,M,60 a 74 ans,227410
+2025,Centre-Val de Loire,F,60 a 74 ans,254037
+2025,Centre-Val de Loire,M,75 ans et plus,127740
+2025,Centre-Val de Loire,F,75 ans et plus,183422
+2025,Corse,M,0 a 19 ans,36179
+2025,Corse,F,0 a 19 ans,34900
+2025,Corse,M,20 a 39 ans,37859
+2025,Corse,F,20 a 39 ans,39630
+2025,Corse,M,40 a 59 ans,47113
+2025,Corse,F,40 a 59 ans,49026
+2025,Corse,M,60 a 74 ans,33784
+2025,Corse,F,60 a 74 ans,36401
+2025,Corse,M,75 ans et plus,19402
+2025,Corse,F,75 ans et plus,25868
+2025,Grand Est,M,0 a 19 ans,626365
+2025,Grand Est,F,0 a 19 ans,591816
+2025,Grand Est,M,20 a 39 ans,657130
+2025,Grand Est,F,20 a 39 ans,641515
+2025,Grand Est,M,40 a 59 ans,702766
+2025,Grand Est,F,40 a 59 ans,716353
+2025,Grand Est,M,60 a 74 ans,486215
+2025,Grand Est,F,60 a 74 ans,538816
+2025,Grand Est,M,75 ans et plus,236693
+2025,Grand Est,F,75 ans et plus,346382
+2025,Hauts-de-France,M,0 a 19 ans,747813
+2025,Hauts-de-France,F,0 a 19 ans,710906
+2025,Hauts-de-France,M,20 a 39 ans,715255
+2025,Hauts-de-France,F,20 a 39 ans,719247
+2025,Hauts-de-France,M,40 a 59 ans,747455
+2025,Hauts-de-France,F,40 a 59 ans,762577
+2025,Hauts-de-France,M,60 a 74 ans,473031
+2025,Hauts-de-France,F,60 a 74 ans,539390
+2025,Hauts-de-France,M,75 ans et plus,216398
+2025,Hauts-de-France,F,75 ans et plus,341861
+2025,Île-de-France,M,0 a 19 ans,1548027
+2025,Île-de-France,F,0 a 19 ans,1476487
+2025,Île-de-France,M,20 a 39 ans,1709549
+2025,Île-de-France,F,20 a 39 ans,1788676
+2025,Île-de-France,M,40 a 59 ans,1574991
+2025,Île-de-France,F,40 a 59 ans,1637644
+2025,Île-de-France,M,60 a 74 ans,800126
+2025,Île-de-France,F,60 a 74 ans,923184
+2025,Île-de-France,M,75 ans et plus,402433
+2025,Île-de-France,F,75 ans et plus,589732
+2025,Normandie,M,0 a 19 ans,390114
+2025,Normandie,F,0 a 19 ans,368801
+2025,Normandie,M,20 a 39 ans,375604
+2025,Normandie,F,20 a 39 ans,368203
+2025,Normandie,M,40 a 59 ans,407565
+2025,Normandie,F,40 a 59 ans,420803
+2025,Normandie,M,60 a 74 ans,295487
+2025,Normandie,F,60 a 74 ans,333430
+2025,Normandie,M,75 ans et plus,151359
+2025,Normandie,F,75 ans et plus,229946
+2025,Nouvelle-Aquitaine,M,0 a 19 ans,653610
+2025,Nouvelle-Aquitaine,F,0 a 19 ans,619739
+2025,Nouvelle-Aquitaine,M,20 a 39 ans,666721
+2025,Nouvelle-Aquitaine,F,20 a 39 ans,661011
+2025,Nouvelle-Aquitaine,M,40 a 59 ans,774437
+2025,Nouvelle-Aquitaine,F,40 a 59 ans,807982
+2025,Nouvelle-Aquitaine,M,60 a 74 ans,573555
+2025,Nouvelle-Aquitaine,F,60 a 74 ans,644624
+2025,Nouvelle-Aquitaine,M,75 ans et plus,322404
+2025,Nouvelle-Aquitaine,F,75 ans et plus,467126
+2025,Occitanie,M,0 a 19 ans,683106
+2025,Occitanie,F,0 a 19 ans,647727
+2025,Occitanie,M,20 a 39 ans,699821
+2025,Occitanie,F,20 a 39 ans,699203
+2025,Occitanie,M,40 a 59 ans,763319
+2025,Occitanie,F,40 a 59 ans,801055
+2025,Occitanie,M,60 a 74 ans,547237
+2025,Occitanie,F,60 a 74 ans,609243
+2025,Occitanie,M,75 ans et plus,310272
+2025,Occitanie,F,75 ans et plus,440604
+2025,Pays de la Loire,M,0 a 19 ans,472255
+2025,Pays de la Loire,F,0 a 19 ans,444903
+2025,Pays de la Loire,M,20 a 39 ans,455324
+2025,Pays de la Loire,F,20 a 39 ans,443006
+2025,Pays de la Loire,M,40 a 59 ans,496039
+2025,Pays de la Loire,F,40 a 59 ans,499999
+2025,Pays de la Loire,M,60 a 74 ans,327160
+2025,Pays de la Loire,F,60 a 74 ans,364052
+2025,Pays de la Loire,M,75 ans et plus,175893
+2025,Pays de la Loire,F,75 ans et plus,258088
+2025,Provence-Alpes-Côte d'Azur,M,0 a 19 ans,571982
+2025,Provence-Alpes-Côte d'Azur,F,0 a 19 ans,537735
+2025,Provence-Alpes-Côte d'Azur,M,20 a 39 ans,570317
+2025,Provence-Alpes-Côte d'Azur,F,20 a 39 ans,586070
+2025,Provence-Alpes-Côte d'Azur,M,40 a 59 ans,644928
+2025,Provence-Alpes-Côte d'Azur,F,40 a 59 ans,686031
+2025,Provence-Alpes-Côte d'Azur,M,60 a 74 ans,449482
+2025,Provence-Alpes-Côte d'Azur,F,60 a 74 ans,519380
+2025,Provence-Alpes-Côte d'Azur,M,75 ans et plus,274707
+2025,Provence-Alpes-Côte d'Azur,F,75 ans et plus,400955
+2025,DROM,M,0 a 19 ans,353230
+2025,DROM,F,0 a 19 ans,346599
+2025,DROM,M,20 a 39 ans,226336
+2025,DROM,F,20 a 39 ans,279364
+2025,DROM,M,40 a 59 ans,254028
+2025,DROM,F,40 a 59 ans,297651
+2025,DROM,M,60 a 74 ans,164820
+2025,DROM,F,60 a 74 ans,183748
+2025,DROM,M,75 ans et plus,61654
+2025,DROM,F,75 ans et plus,86227

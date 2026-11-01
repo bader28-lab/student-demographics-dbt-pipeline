@@ -1,0 +1,7 @@
+student_demographics:
+  target: local
+  outputs:
+    local:
+      type: duckdb
+      path: student_demographics.duckdb
+      threads: 4

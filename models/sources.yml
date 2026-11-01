@@ -2,17 +2,17 @@ version: 2
 
 sources:
   - name: openclassrooms
-    description: Donnees brutes des etudiants du parcours Data, issues du CRM interne OC
-    database: raw
-    schema: openclassrooms
+    description: Donnees brutes des etudiants du parcours Data, issues du CRM interne OC. En local, le fichier est un jeu synthetique de meme schema (voir scripts/generate_synthetic_students.py)
+    meta:
+      external_location: "data/{name}.csv"
     tables:
       - name: students_data
         description: Une ligne par inscription etudiant au parcours Data, avant nettoyage
 
   - name: insee
     description: Donnees de population francaise par region, sexe et tranche d'age, issues de l'INSEE, utilisees pour contextualiser le profil des etudiants OC
-    database: raw
-    schema: insee
     tables:
       - name: population_region
+        meta:
+          external_location: "data/insee_population_region.csv"
         description: Estimation de population par region, sexe et grande classe d'age (2022-2025)
