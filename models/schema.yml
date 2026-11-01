@@ -1,0 +1,55 @@
+version: 2
+
+models:
+  - name: stg_students
+    description: Table de staging des inscriptions etudiantes au parcours Data. Grain = une ligne par etudiant et par annee d'inscription (un meme etudiant peut se reinscrire plusieurs annees, 568 cas identifies). Valeurs GENDER manquantes recodees en 'Non declare', colonne PATH_CATEGORY_NAME supprimee (valeur constante). Aucun doublon technique dans la source (verifie par audit).
+    columns:
+      - name: inscription_id
+        description: Cle unique technique (user_id + annee), identifie une inscription
+        data_tests:
+          - unique
+          - not_null
+      - name: user_id
+        description: Identifiant de l'etudiant (peut apparaitre sur plusieurs annees en cas de reinscription)
+        data_tests:
+          - not_null
+      - name: age_group
+        description: Tranche d'age de l'etudiant au debut du parcours
+        data_tests:
+          - not_null
+      - name: gender
+        description: Genre declare, 'Non declare' si manquant a la source
+        data_tests:
+          - not_null
+      - name: region
+        description: Region de residence de l'etudiant
+        data_tests:
+          - not_null
+      - name: year_path_started
+        description: Annee de debut du parcours
+        data_tests:
+          - not_null
+
+  - name: mart_students_by_year
+    description: Table d'analyse agregeant le nombre d'inscriptions par annee, tranche d'age, genre et region. Base pour les indicateurs de repartition et d'evolution du profil sociodemographique.
+    columns:
+      - name: year_path_started
+        description: Annee de debut du parcours
+        data_tests:
+          - not_null
+      - name: nb_students
+        description: Nombre d'inscriptions correspondant a la combinaison annee/age/genre/region
+        data_tests:
+          - not_null
+
+  - name: mart_comparaison_insee
+    description: Table comparant le profil des etudiants OC (annee, region, sexe, tranche d'age) a la population francaise correspondante, source INSEE. Les tranches d'age des etudiants sont recodees pour correspondre aux 5 grandes classes d'age INSEE.
+    columns:
+      - name: year_path_started
+        description: Annee de debut du parcours
+        data_tests:
+          - not_null
+      - name: nb_students
+        description: Nombre d'inscriptions OC pour la combinaison annee/region/sexe/tranche d'age
+        data_tests:
+          - not_null

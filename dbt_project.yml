@@ -1,0 +1,28 @@
+# Nom du projet dbt
+name: 'p8_analyse_sociodemographique_oc'
+version: '1.0.0'
+config-version: 2
+
+# Profil de connexion utilise par ce projet
+profile: 'default'
+
+# Emplacements des differents types de fichiers du projet
+model-paths: ["models"]
+analysis-paths: ["analyses"]
+test-paths: ["tests"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+
+target-path: "target"
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+# Configuration des modeles
+# Documentation complete : https://docs.getdbt.com/docs/configuring-models
+models:
+  p8_analyse_sociodemographique_oc:
+    +materialized: view
+    marts:
+      +materialized: table
