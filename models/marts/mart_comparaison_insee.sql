@@ -17,7 +17,7 @@ students_recoded as (
         case
             when age_group in ('20-24 ans', '25-29 ans', '30-34 ans', '35-39 ans') then '20 a 39 ans'
             when age_group in ('40-44 ans', '45-49 ans', '50-54 ans', '55-59 ans') then '40 a 59 ans'
-            when age_group in ('60-64 ans', '60 ans ou plus') then '60 a 74 ans'
+            when age_group in ('60-64 ans', '60 ans ou plus') then '60 ans et plus'
             else 'Autre'
         end as age_band_insee
 
@@ -41,14 +41,19 @@ students_agg as (
 
 insee_pop as (
 
+    /* OC ne detaille pas au dela de 60 ans : on regroupe les deux classes INSEE pour comparer a meme perimetre */
     select
         year,
         region,
         sexe,
-        age_band_insee,
-        population
+        case
+            when age_band_insee in ('60 a 74 ans', '75 ans et plus') then '60 ans et plus'
+            else age_band_insee
+        end as age_band_insee,
+        sum(population) as population
 
     from {{ ref('stg_insee_population') }}
+    group by 1, 2, 3, 4
 
 ),
 

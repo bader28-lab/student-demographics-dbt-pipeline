@@ -71,6 +71,12 @@ models:
           - not_null:
               config:
                 where: "sexe in ('M', 'F')"
+      - name: age_band_insee
+        description: Classe d'age commune OC / INSEE. '60 ans et plus' regroupe les classes INSEE 60 a 74 ans et 75 ans et plus
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['20 a 39 ans', '40 a 59 ans', '60 ans et plus']
       - name: has_insee_match
         description: Vrai si la ligne a une population INSEE correspondante, donc utilisable pour un taux de representation
         data_tests:
