@@ -8,11 +8,11 @@ final as (
 
     select
         user_id || '-' || year_path_started as inscription_id,
-        user_id,
-        age_group,
+        user_id as user_id,
+        age_group as age_group,
         coalesce(gender, 'Non declare') as gender,
-        region,
-        year_path_started
+        region as region,
+        year_path_started as year_path_started
 
     from source
 
