@@ -19,4 +19,3 @@ aggregated as (
 )
 
 select * from aggregated
-order by year_path_started, age_group, region
