@@ -1,4 +1,4 @@
-# 🎓 Student Demographics: a tested dbt Pipeline
+# Student Demographics: a tested dbt Pipeline
 
 **How has the profile of data students changed between 2022 and 2025, and how does it compare with the French population?** A dbt pipeline (raw → staging → marts) with data quality tests, GDPR safeguards and an INSEE enrichment, originally built on Snowflake and now runnable locally with DuckDB.
 
@@ -6,7 +6,7 @@
 
 Project 8 of the OpenClassrooms Data Analyst program · Deliverables (presentation, model descriptions) are in French.
 
-## 📋 Business context
+## Business context
 
 The Lead Data Analyst of an online education company (case study) wants a reliable view of who enrolls in its data programs. She asks for:
 
@@ -14,7 +14,7 @@ The Lead Data Analyst of an online education company (case study) wants a reliab
 2. **Analysis tables** on the evolution of enrollments by year, age, gender and region.
 3. A **comparison with public INSEE data**, to see which groups are over or under represented.
 
-## 🎯 Key results
+## Key results
 
 Figures from the original run on Snowflake (4,647 enrollment rows, 2022 to 2025).
 
@@ -25,16 +25,16 @@ Figures from the original run on Snowflake (4,647 enrollment rows, 2022 to 2025)
 
 ![Regional weight: French population vs enrollments, 2025](images/regional_representation_2025.png)
 
-## 📁 Data
+## Data
 
 | Source | Content | Published here |
 |---|---|---|
-| Enrollment export (case study data) | One row per enrollment: pseudonymized ID, age group, gender, region, start year | ❌ Replaced by a synthetic dataset with the same schema |
-| [INSEE population estimates](https://www.insee.fr/fr/statistiques/1893198) | Population by region, sex and age band, 2022 to 2025 | ✅ `data/insee_population_region.csv` |
+| Enrollment export (case study data) | One row per enrollment: pseudonymized ID, age group, gender, region, start year | No, replaced by a synthetic dataset with the same schema |
+| [INSEE population estimates](https://www.insee.fr/fr/statistiques/1893198) | Population by region, sex and age band, 2022 to 2025 | Yes, `data/insee_population_region.csv` |
 
 The original enrollment file cannot be shared. `scripts/generate_synthetic_students.py` generates 4,622 fictional enrollments from rounded distributions, with re-enrollments and consistent profiles across years, so the pipeline runs end to end. Results computed on this file are illustrative only.
 
-## 🔬 Approach
+## Approach
 
 ### Architecture
 
@@ -70,7 +70,7 @@ insee.population_region ───────► stg_insee_population ───�
 
 The project was delivered on dbt Platform and Snowflake with 11 tests. When the trials expired, I moved it to DuckDB and reviewed my own code. The commit history shows each change: explicit column renaming in staging, a staging model for INSEE, the 60+ age band fix, the `has_insee_match` flag, grain tests, and the removal of an `order by` from a mart.
 
-## 🔒 GDPR
+## GDPR
 
 - **No direct identifiers:** no name or email, only a pseudonymized technical ID.
 - **Gender treated as sensitive:** missing values are never reconstructed.
@@ -78,7 +78,7 @@ The project was delivered on dbt Platform and Snowflake with 11 tests. When the 
 - **Public, already aggregated INSEE data:** no re-identification risk.
 - **Nothing from the original dataset is published** in this repository.
 
-## 🎓 Skills
+## Skills
 
 - Design a layered dbt project (sources, staging, marts) and document it in YAML
 - Audit the grain of a dataset before aggregating, and quantify the impact of getting it wrong
@@ -87,7 +87,7 @@ The project was delivered on dbt Platform and Snowflake with 11 tests. When the 
 - Apply GDPR principles: minimization, pseudonymization, aggregation
 - Make a cloud project reproducible locally
 
-## 🛠️ Tech stack
+## Tech stack
 
 | Tool | Use |
 |---|---|
@@ -98,7 +98,7 @@ The project was delivered on dbt Platform and Snowflake with 11 tests. When the 
 | Python, pandas, NumPy | Synthetic data generation |
 | Plotly | Charts of the original analysis |
 
-## 🗂️ Repository structure
+## Repository structure
 
 ```
 ├── models/
@@ -116,7 +116,7 @@ The project was delivered on dbt Platform and Snowflake with 11 tests. When the 
 └── requirements.txt
 ```
 
-## ▶️ How to reproduce
+## How to reproduce
 
 ```bash
 python -m venv .venv && source .venv/bin/activate
@@ -126,7 +126,7 @@ dbt build                                       # 4 models, 17 tests
 dbt docs generate && dbt docs serve
 ```
 
-## ⚠️ Limitations
+## Limitations
 
 - **Enrollments only:** no data on completion or success, so the analysis says who enrolls, not who graduates.
 - **Coarse INSEE age bands:** comparisons are limited to 20 to 39, 40 to 59 and 60 and over.
@@ -134,6 +134,6 @@ dbt docs generate && dbt docs serve
 - **Synthetic data in this repository:** it reproduces the structure, not the real results.
 - **The delivered presentation predates the 60+ fix,** so its senior comparison slightly overstates their representation.
 
-## 👤 Author
+## Author
 
 **Bader B.**, Data Analyst in training at OpenClassrooms
